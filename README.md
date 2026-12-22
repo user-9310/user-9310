@@ -1,13 +1,22 @@
-<div align="center">
+<h1 align="center">Bonjour, moi c’est user-9310 👋</h1>
 
-<h1>🎮 Salut, moi c’est user-9310 !</h1>
-<h3>Bienvenue dans mon coin de GitHub ✨</h3>
-<p><img src="https://img.shields.io/badge/GAMING-8A2BE2?style=for-the-badge" alt="Gaming"> <img src="https://img.shields.io/badge/CODE-00BFFF?style=for-the-badge" alt="Code"> <img src="https://img.shields.io/badge/CREATION-FF4D9D?style=for-the-badge" alt="Création"></p>
-<hr>
-<p>🕹️ <strong>Jeux vidéo, idées et découvertes</strong></p>
-<p>Un espace pour explorer, expérimenter et partager ce que je crée.</p>
-<h3>🚀 À découvrir</h3>
-<p>Retrouve mes projets publics dans l’onglet <a href="https://github.com/user-9310?tab=repositories">Repositories</a>.</p>
-<hr>
-<p>💜 Merci d’être passé !</p>
-</div>
+<p align="center">
+  Je développe en <strong>C</strong>, <strong>JavaScript</strong> et <strong>Python</strong>.<br>
+  Sur ce profil, je partage mes projets et mon travail autour du code.
+</p>
+
+<h2 align="center">Langages</h2>
+
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" alt="Logo C" width="64" height="64">&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="Logo JavaScript" width="64" height="64">&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Logo Python" width="64" height="64">
+</p>
+
+<p align="center"><strong>C &nbsp; · &nbsp; JavaScript &nbsp; · &nbsp; Python</strong></p>
+
+---
+
+### Mes projets
+
+Tu peux découvrir mes projets publics dans l’onglet [Repositories](https://github.com/user-9310?tab=repositories).
