@@ -13,7 +13,9 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Logo Python" width="40" height="40">
 </p>
 
-<p align="center"><strong>C &nbsp; · &nbsp; JavaScript &nbsp; · &nbsp; Python</strong></p>
+<p align="center"><sub>C &nbsp; · &nbsp; JavaScript &nbsp; · &nbsp; Python</sub></p>
+
+<p align="center"><img src="https://github.com/user-9310/user-9310/raw/refs/heads/main/snake.gif" alt="Animation décorative : serpent sur une grille de carrés verts" width="440"></p>
 
 ---
 
