@@ -15,7 +15,7 @@
 
 <p align="center"><sub>C &nbsp; · &nbsp; JavaScript &nbsp; · &nbsp; Python</sub></p>
 
-<p align="center"><img src="https://github.com/user-9310/user-9310/raw/refs/heads/main/snake-slow.gif" alt="Animation décorative : serpent sur une grille de carrés verts" width="440"></p>
+<p align="center"><img src="https://github.com/user-9310/user-9310/raw/refs/heads/main/snake-fluid.gif" alt="Animation décorative : serpent sur une grille de carrés verts" width="440"></p>
 
 ---
 
